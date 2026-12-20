@@ -3,9 +3,6 @@
 > **The anti-productivity app.** Productivity apps make procrastinators feel worse. **Later.** gives you company, chaos, and a banger soundtrack instead — with **zero guilt and no Done button**.
 
 - **Live demo:** https://YOUR-USERNAME.github.io/YOUR-REPO/ *(replace with your real GitHub Pages link)*
-- **Demo video:** [Add 2–3 min demo video link here]
-- **Screenshot:** [Add screenshot here]
-- **Ticket / prompt nod:** [Add your 1-line overheard ticket reference here]
 
 ---
 
