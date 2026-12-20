@@ -2,7 +2,7 @@
 
 > **The anti-productivity app.** Dump what you're avoiding, hear it as a rap or a qawwali, spin a globe, and avoid things together. No Done button, only snoozing.
 
-**Live demo:** https://maryamfarhan.github.io/later/ | 
+**Live demo:** https://maryamfarhan.github.io/later/  | 
 **Demo video:** https://youtu.be/zn0cCjEnjCo
 
 Productivity apps turn unfinished tasks into shame. **Later.** flips that: laugh at your list, take a side quest around the planet, and hang out with other avoiders so you don't feel alone.
