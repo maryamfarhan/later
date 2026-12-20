@@ -3,40 +3,44 @@
 > **The anti-productivity app.** Dump what you're avoiding, hear it as a rap or a qawwali, spin a globe, and avoid things together. No Done button, only snoozing.
 
 **Live demo:** https://maryamfarhan.github.io/later/
-
-**Demo Video:** https://youtu.be/zn0cCjEnjCo
+**Demo video:** https://youtu.be/zn0cCjEnjCo
 
 Productivity apps turn unfinished tasks into shame. **Later.** flips that: laugh at your list, take a side quest around the planet, and hang out with other avoiders so you don't feel alone.
 
-## Try it in 30 seconds
-Tap **🎬 30-sec demo** at the top. It loads three relatable tasks, switches to **Qawwali energy** and plays your song, with Urdu lyrics and the "Huss huss!" chorus.
+Built from scratch for the Banao buildathon (20 Dec 2026).
+
+---
 
 ## Features
 
 ### 🌀 Chaos Pit
-- **Dump it all:** add `To do` or private `Bugging me` items, snooze them with "Not now", and watch the Avoidance Energy meter climb.
-- **Hear your failures:** your tasks become a song in four vibes: Old-school boom bap, Trap, Dramatic ballad, and **Qawwali energy**.
-- **Urdu qawwali:** lyrics show in real Urdu script (Nastaliq) with a romanized line underneath. If your device has an Urdu voice (`ur-PK`), it sings the Urdu. Otherwise it sings the romanized version.
-- **Audio Studio:** voice picker, separate beat and huss volume, record or upload your own huss and beat (stored in IndexedDB).
-- **Zero-voice fallback:** with no speech voices, it plays a synth melody, beat and huss chant instead.
+- **Dump it all:** add To do or private "Bugging me" tasks, snooze them ("Not now"), and watch your Avoidance Energy meter climb. A one-click demo button loads 3 relatable tasks.
+- **Hear your failures:** turns your avoided tasks into a song in 4 vibes: old-school boom bap, trap, dramatic ballad, and qawwali (with Urdu script and a "Huss huss!" chorus).
+- **Audio Studio:** voice selector, separate beat and huss volume sliders, record your own huss, or upload your own huss or beat.
 
 ### 🎪 Side Quest Circus
-- **Interactive globe:** drag it or spin for 25 destinations (including Pakistan/K2), with passport stamps, facts and avoidance tips. New stamps trigger confetti.
-- **Procrastivities:** silly quests, points, ranks from *Casual Dodger* to *Grandmaster of Later*, and a photo gallery.
-- **Memories:** Polaroid studio with 24 emoji stickers and 10 stamps, with or without a photo, and PNG export.
+- **3D globe:** drag it or spin to land on 25 destinations (including Pakistan / K2), with passport stamps, fun facts, and cheeky avoidance tips.
+- **Procrastivities:** silly quests, Avoidance Points, and ranks from Casual Dodger to Grandmaster of Later.
+- **Memories:** make Polaroid cards with stickers and stamps, and download them as PNG.
 
 ### 🛋️ Couch Club
-- **The Lounge:** live presence, nudges and venting over public `ntfy.sh`, with a clearly labeled demo crowd when offline.
-- **Later Wrapped:** your avoidance archetype and stats as text or a 1080×1350 PNG poster.
+- **The Lounge:** live presence, nudges, and venting, with a labeled demo crowd as a fallback.
+- **Later Wrapped:** your anti-productivity archetype and stats, as a shareable 1080×1350 poster.
 
-## Privacy and limits
-- Tasks, photos, stickers, stamps and audio stay in **your browser** (`localStorage` / `IndexedDB`). Nothing is uploaded to a server.
-- `Bugging me` items are **never** shared in the Lounge. Only your oldest `To do` (40 characters) is shown, and you can turn sharing off.
-- The Lounge uses a public `ntfy.sh` topic with client-side profanity filtering and a 1.5 s vent cooldown. A production version would use authenticated realtime with server-side moderation.
-- Spoken Urdu needs an Urdu voice installed on the device. Windows and Android can add one. Most Macs have none, so the romanized fallback is used.
+---
 
 ## Tech
-Single-file HTML, CSS and vanilla JS with no build step. Web Audio API (synthesized beats and huss), Web Speech API, Canvas (globe, Polaroid and Wrapped exports), IndexedDB, and `ntfy.sh` over SSE. Fonts from Google Fonts.
+
+Single-file HTML, CSS and vanilla JavaScript. No build step, no framework.
+Web Audio API (synthesized beats and chants), Web Speech API, HTML Canvas, IndexedDB / localStorage, and ntfy.sh (live Lounge).
+
+## Privacy and limitations
+
+- **Local-first:** tasks, photos, stickers, and audio clips stay in your browser.
+- **Private tasks stay private:** "Bugging me" tasks are never shared in the Lounge.
+- **Public Lounge:** the demo uses a public ntfy.sh topic, with only a client-side profanity filter. A production version would use authentication and server-side moderation.
+- **Urdu voice:** the Urdu text always shows. Spoken Urdu needs an Urdu voice installed on the device, and otherwise it sings the romanized lines.
 
 ## Run locally
-Open `index.html` in Chrome or Edge. No install needed.
+
+Open `index.html` in any modern browser (Chrome or Edge recommended).
