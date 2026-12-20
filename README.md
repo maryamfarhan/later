@@ -2,7 +2,7 @@
 
 > **The anti-productivity app.** Productivity apps make procrastinators feel worse. **Later.** gives you company, chaos, and a banger soundtrack instead — with **zero guilt and no Done button**.
 
-- **Live demo:** https://maryamfarhan.github.io/later/*
+- **Live demo:** https://maryamfarhan.github.io/later/
 
 ---
 
